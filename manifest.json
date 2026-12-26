@@ -24,6 +24,15 @@
     },
     {
       "group": "EBiDAN/超特急",
+      "folder": "EBiDAN/超特急/カイ",
+      "textFile": "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%82%AB%E3%82%A4/text.txt",
+      "images": [
+        "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%82%AB%E3%82%A4/kai_002.webp",
+        "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%82%AB%E3%82%A4/%E3%82%AB%E3%82%A4_001.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/超特急",
       "folder": "EBiDAN/超特急/リョウガ",
       "textFile": "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%83%AA%E3%83%A7%E3%82%A6%E3%82%AC/text.txt",
       "images": [
