@@ -70,6 +70,15 @@
     },
     {
       "group": "EBiDAN/超特急",
+      "folder": "EBiDAN/超特急/マサヒロ",
+      "textFile": "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%83%9E%E3%82%B5%E3%83%92%E3%83%AD/text.txt",
+      "images": [
+        "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%83%9E%E3%82%B5%E3%83%92%E3%83%AD/masahiro_001.webp",
+        "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%83%9E%E3%82%B5%E3%83%92%E3%83%AD/msahiro_002.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/超特急",
       "folder": "EBiDAN/超特急/リョウガ",
       "textFile": "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%83%AA%E3%83%A7%E3%82%A6%E3%82%AC/text.txt",
       "images": [
