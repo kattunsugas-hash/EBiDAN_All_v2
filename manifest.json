@@ -16,6 +16,15 @@
     },
     {
       "group": "EBiDAN/BUDDiiS",
+      "folder": "EBiDAN/BUDDiiS/FUMIYA",
+      "textFile": "./EBiDAN/BUDDiiS/FUMIYA/text.txt",
+      "images": [
+        "./EBiDAN/BUDDiiS/FUMIYA/FUMIYA001.webp",
+        "./EBiDAN/BUDDiiS/FUMIYA/FUMIYA002.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/BUDDiiS",
       "folder": "EBiDAN/BUDDiiS/HARUKI",
       "textFile": "./EBiDAN/BUDDiiS/HARUKI/text.txt",
       "images": [
