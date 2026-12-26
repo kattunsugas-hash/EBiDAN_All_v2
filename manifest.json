@@ -66,6 +66,15 @@
     },
     {
       "group": "EBiDAN/BUDDiiS",
+      "folder": "EBiDAN/BUDDiiS/SHOOT",
+      "textFile": "./EBiDAN/BUDDiiS/SHOOT/text.txt",
+      "images": [
+        "./EBiDAN/BUDDiiS/SHOOT/SHOOT001.webp",
+        "./EBiDAN/BUDDiiS/SHOOT/SHOOT002.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/BUDDiiS",
       "folder": "EBiDAN/BUDDiiS/SHOW",
       "textFile": "./EBiDAN/BUDDiiS/SHOW/text.txt",
       "images": [
