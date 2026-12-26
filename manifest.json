@@ -17,6 +17,16 @@
       ]
     },
     {
+      "group": "EBiDAN/BUDDiiS",
+      "folder": "EBiDAN/BUDDiiS/MORRIE",
+      "textFile": "./EBiDAN/BUDDiiS/MORRIE/text.txt",
+      "images": [
+        "./EBiDAN/BUDDiiS/MORRIE/MORIRIE001.webp",
+        "./EBiDAN/BUDDiiS/MORRIE/MORRIE002.webp",
+        "./EBiDAN/BUDDiiS/MORRIE/MORRIE003.webp"
+      ]
+    },
+    {
       "group": "EBiDAN/BUDiiS",
       "folder": "EBiDAN/BUDiiS/FUMONORI",
       "textFile": "./EBiDAN/BUDiiS/FUMONORI/text.txt",
