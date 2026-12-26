@@ -46,6 +46,15 @@
     },
     {
       "group": "EBiDAN/BUDDiiS",
+      "folder": "EBiDAN/BUDDiiS/SHOW",
+      "textFile": "./EBiDAN/BUDDiiS/SHOW/text.txt",
+      "images": [
+        "./EBiDAN/BUDDiiS/SHOW/SHOW001.webp",
+        "./EBiDAN/BUDDiiS/SHOW/SHOW002.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/BUDDiiS",
       "folder": "EBiDAN/BUDDiiS/YUMA",
       "textFile": "./EBiDAN/BUDDiiS/YUMA/text.txt",
       "images": [
