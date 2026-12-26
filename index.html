@@ -6,6 +6,21 @@
   <title>EBiDAN ランダム画像ビューア</title>
   <style>
     body { font-family: sans-serif; text-align: center; padding: 24px; }
+    #filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 18px;
+      font-size: 14px;
+    }
+    #filter-bar label {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      cursor: pointer;
+      user-select: none;
+    }
     #image-container { display: inline-block; cursor: pointer; transition: transform 0.1s; }
     #image-container img { width: 150px; height: 150px; object-fit: cover; border-radius: 15px; background: #f3f3f3; }
     #text-wrap { margin-top: 18px; }
@@ -22,32 +37,89 @@
   </style>
 </head>
 <body>
+  <div id="filter-bar">
+    <label><input type="checkbox" id="check-all-ebidan" checked />EBiDAN</label>
+    <span id="group-checks"></span>
+  </div>
+
   <p style="color:#666;">▼ 画像をクリックしてね</p>
   <div id="image-container"><img id="photo" alt="" /></div>
   <div id="text-wrap"><div id="text-display"></div></div>
   <div><button id="next-btn" type="button">別の画像をランダム表示</button></div>
 
   <script>
-    const SEEN_KEY = "ebidan_v2_seen_v1";
-    let allPhotos = [];
+    const SEEN_KEY = "ebidan_v2_seen_v3";
+    let allEntries = [];
+    let activePhotos = [];
     let currentPhoto = null;
     const textCache = new Map();
 
-    function getSeenSet() {
-      try { return new Set(JSON.parse(sessionStorage.getItem(SEEN_KEY) || "[]")); }
-      catch { return new Set(); }
+    function shortGroupLabel(groupPath) {
+      // "EBiDAN/超特急" -> "超特急"
+      const parts = (groupPath || "").split("/").filter(Boolean);
+      return parts.length >= 2 ? parts.slice(1).join("/") : (groupPath || "");
+    }
+
+    function getSeenMap() {
+      try { return JSON.parse(sessionStorage.getItem(SEEN_KEY) || "{}"); }
+      catch { return {}; }
+    }
+
+    function saveSeenMap(map) {
+      sessionStorage.setItem(SEEN_KEY, JSON.stringify(map));
+    }
+
+    function getCheckedGroups() {
+      return [...document.querySelectorAll("#group-checks input[type='checkbox']:checked")]
+        .map(el => el.value);
+    }
+
+    function getFilterKey() {
+      return getCheckedGroups().slice().sort().join("|") || "__NONE__";
+    }
+
+    function syncParentCheckbox() {
+      const boxes = [...document.querySelectorAll("#group-checks input[type='checkbox']")];
+      const parent = document.getElementById("check-all-ebidan");
+      parent.checked = boxes.length > 0 && boxes.every(b => b.checked);
+    }
+
+    function buildGroupCheckboxes(groupPaths) {
+      const container = document.getElementById("group-checks");
+      container.innerHTML = "";
+      const sorted = [...new Set(groupPaths)].sort((a, b) => a.localeCompare(b, "ja"));
+
+      for (const groupPath of sorted) {
+        const label = document.createElement("label");
+        const input = document.createElement("input");
+        input.type = "checkbox";
+        input.value = groupPath;
+        input.checked = true;
+        input.addEventListener("change", () => {
+          syncParentCheckbox();
+          applySelection();
+        });
+        label.appendChild(input);
+        label.appendChild(document.createTextNode(shortGroupLabel(groupPath)));
+        container.appendChild(label);
+      }
+      syncParentCheckbox();
     }
 
     function pickNextPhoto() {
-      let seen = getSeenSet();
-      let pool = allPhotos.filter(p => !seen.has(p.image));
+      if (activePhotos.length === 0) return null;
+      const key = getFilterKey();
+      const map = getSeenMap();
+      let seen = new Set(map[key] || []);
+      let pool = activePhotos.filter(p => !seen.has(p.image));
       if (pool.length === 0) {
         seen = new Set();
-        pool = allPhotos;
+        pool = activePhotos;
       }
       const next = pool[Math.floor(Math.random() * pool.length)];
       seen.add(next.image);
-      sessionStorage.setItem(SEEN_KEY, JSON.stringify([...seen]));
+      map[key] = [...seen];
+      saveSeenMap(map);
       return next;
     }
 
@@ -64,15 +136,43 @@
     function renderPhoto(photo) {
       currentPhoto = photo;
       const img = document.getElementById("photo");
+      const display = document.getElementById("text-display");
+      if (!photo) {
+        img.removeAttribute("src");
+        img.alt = "";
+        display.textContent = "表示対象の画像がありません";
+        return;
+      }
       img.loading = "eager";
       img.decoding = "async";
       img.alt = photo.folder;
       img.onerror = () => {
-        document.getElementById("text-display").textContent = `画像が読み込めません:\n${photo.image}`;
+        display.textContent = `画像が読み込めません:\n${photo.image}`;
       };
       img.src = photo.image;
-      document.getElementById("text-display").textContent = "";
+      display.textContent = "";
     }
+
+    function applySelection() {
+      const selected = new Set(getCheckedGroups());
+      activePhotos = allEntries
+        .filter(e => selected.has(e.group))
+        .flatMap(e => (e.images || []).map(image => ({
+          group: e.group,
+          folder: e.folder,
+          textFile: e.textFile,
+          image
+        })));
+      renderPhoto(pickNextPhoto());
+    }
+
+    document.getElementById("check-all-ebidan").addEventListener("change", (e) => {
+      const checked = e.target.checked;
+      document.querySelectorAll("#group-checks input[type='checkbox']").forEach(box => {
+        box.checked = checked;
+      });
+      applySelection();
+    });
 
     document.getElementById("image-container").addEventListener("click", async (e) => {
       if (!currentPhoto) return;
@@ -89,7 +189,7 @@
     });
 
     document.getElementById("next-btn").addEventListener("click", () => {
-      if (allPhotos.length > 0) renderPhoto(pickNextPhoto());
+      renderPhoto(pickNextPhoto());
     });
 
     fetch("./manifest.json", { cache: "no-store" })
@@ -97,19 +197,13 @@
         if (!res.ok) throw new Error("manifest.json がまだ生成されていません");
         return res.json();
       })
-      .then(entries => {
-        allPhotos = entries.flatMap(e =>
-          (e.images || []).map(image => ({
-            folder: e.folder,
-            textFile: e.textFile,
-            image
-          }))
-        );
-        if (allPhotos.length === 0) {
-          document.getElementById("text-display").textContent = "画像が見つかりません";
-          return;
-        }
-        renderPhoto(pickNextPhoto());
+      .then(data => {
+        const entries = Array.isArray(data) ? data : (data.items || []);
+        const manifestGroups = Array.isArray(data) ? [] : (data.groups || []);
+        allEntries = entries;
+        const derivedGroups = entries.map(e => e.group).filter(Boolean);
+        buildGroupCheckboxes([...manifestGroups, ...derivedGroups]);
+        applySelection();
       })
       .catch(err => {
         document.getElementById("text-display").textContent = err.message;
