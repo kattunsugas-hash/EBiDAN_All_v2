@@ -45,6 +45,16 @@
       ]
     },
     {
+      "group": "EBiDAN/BUDDiiS",
+      "folder": "EBiDAN/BUDDiiS/YUMA",
+      "textFile": "./EBiDAN/BUDDiiS/YUMA/text.txt",
+      "images": [
+        "./EBiDAN/BUDDiiS/YUMA/YUMA001.webp",
+        "./EBiDAN/BUDDiiS/YUMA/YUMA002.webp",
+        "./EBiDAN/BUDDiiS/YUMA/YUMA003.webp"
+      ]
+    },
+    {
       "group": "EBiDAN/原因は自分にある。",
       "folder": "EBiDAN/原因は自分にある。/武藤潤",
       "textFile": "./EBiDAN/%E5%8E%9F%E5%9B%A0%E3%81%AF%E8%87%AA%E5%88%86%E3%81%AB%E3%81%82%E3%82%8B%E3%80%82/%E6%AD%A6%E8%97%A4%E6%BD%A4/text.txt",
