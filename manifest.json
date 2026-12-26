@@ -55,6 +55,16 @@
     },
     {
       "group": "EBiDAN/BUDDiiS",
+      "folder": "EBiDAN/BUDDiiS/TAKUYA",
+      "textFile": "./EBiDAN/BUDDiiS/TAKUYA/text.txt",
+      "images": [
+        "./EBiDAN/BUDDiiS/TAKUYA/TAKUYA001.webp",
+        "./EBiDAN/BUDDiiS/TAKUYA/TAKUYA002.webp",
+        "./EBiDAN/BUDDiiS/TAKUYA/TAKUYA003.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/BUDDiiS",
       "folder": "EBiDAN/BUDDiiS/YUMA",
       "textFile": "./EBiDAN/BUDDiiS/YUMA/text.txt",
       "images": [
