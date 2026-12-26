@@ -42,6 +42,15 @@
     },
     {
       "group": "EBiDAN/超特急",
+      "folder": "EBiDAN/超特急/タカシ",
+      "textFile": "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%82%BF%E3%82%AB%E3%82%B7/text.txt",
+      "images": [
+        "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%82%BF%E3%82%AB%E3%82%B7/takasi_001.webp",
+        "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%82%BF%E3%82%AB%E3%82%B7/takasi_002.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/超特急",
       "folder": "EBiDAN/超特急/リョウガ",
       "textFile": "./EBiDAN/%E8%B6%85%E7%89%B9%E6%80%A5/%E3%83%AA%E3%83%A7%E3%82%A6%E3%82%AC/text.txt",
       "images": [
