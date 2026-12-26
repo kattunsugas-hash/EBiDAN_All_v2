@@ -7,6 +7,16 @@
   ],
   "items": [
     {
+      "group": "EBiDAN/BUDDiiS",
+      "folder": "EBiDAN/BUDDiiS/KEVIN",
+      "textFile": "./EBiDAN/BUDDiiS/KEVIN/text.txt",
+      "images": [
+        "./EBiDAN/BUDDiiS/KEVIN/KEVIN001.webp",
+        "./EBiDAN/BUDDiiS/KEVIN/KEVIN002.webp",
+        "./EBiDAN/BUDDiiS/KEVIN/KEVIN003.webp"
+      ]
+    },
+    {
       "group": "EBiDAN/BUDiiS",
       "folder": "EBiDAN/BUDiiS/FUMONORI",
       "textFile": "./EBiDAN/BUDiiS/FUMONORI/text.txt",
