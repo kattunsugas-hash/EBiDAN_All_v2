@@ -124,6 +124,17 @@
     },
     {
       "group": "EBiDAN/ICEx",
+      "folder": "EBiDAN/ICEx/竹野世梛",
+      "textFile": "./EBiDAN/ICEx/%E7%AB%B9%E9%87%8E%E4%B8%96%E6%A2%9B/text.txt",
+      "images": [
+        "./EBiDAN/ICEx/%E7%AB%B9%E9%87%8E%E4%B8%96%E6%A2%9B/sena_001.jpg",
+        "./EBiDAN/ICEx/%E7%AB%B9%E9%87%8E%E4%B8%96%E6%A2%9B/sena_002.webp",
+        "./EBiDAN/ICEx/%E7%AB%B9%E9%87%8E%E4%B8%96%E6%A2%9B/sena_003.webp",
+        "./EBiDAN/ICEx/%E7%AB%B9%E9%87%8E%E4%B8%96%E6%A2%9B/sena_004.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/ICEx",
       "folder": "EBiDAN/ICEx/筒井俊旭",
       "textFile": "./EBiDAN/ICEx/%E7%AD%92%E4%BA%95%E4%BF%8A%E6%97%AD/text.txt",
       "images": [
