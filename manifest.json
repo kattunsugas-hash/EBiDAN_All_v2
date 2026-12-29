@@ -92,6 +92,18 @@
     },
     {
       "group": "EBiDAN/ICEx",
+      "folder": "EBiDAN/ICEx/千田波空斗",
+      "textFile": "./EBiDAN/ICEx/%E5%8D%83%E7%94%B0%E6%B3%A2%E7%A9%BA%E6%96%97/text.txt",
+      "images": [
+        "./EBiDAN/ICEx/%E5%8D%83%E7%94%B0%E6%B3%A2%E7%A9%BA%E6%96%97/tida_001.jpg",
+        "./EBiDAN/ICEx/%E5%8D%83%E7%94%B0%E6%B3%A2%E7%A9%BA%E6%96%97/tida_002.webp",
+        "./EBiDAN/ICEx/%E5%8D%83%E7%94%B0%E6%B3%A2%E7%A9%BA%E6%96%97/tida_003.webp",
+        "./EBiDAN/ICEx/%E5%8D%83%E7%94%B0%E6%B3%A2%E7%A9%BA%E6%96%97/tida_004.webp",
+        "./EBiDAN/ICEx/%E5%8D%83%E7%94%B0%E6%B3%A2%E7%A9%BA%E6%96%97/tida_005.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/ICEx",
       "folder": "EBiDAN/ICEx/志賀李玖",
       "textFile": "./EBiDAN/ICEx/%E5%BF%97%E8%B3%80%E6%9D%8E%E7%8E%96/text.txt",
       "images": [
