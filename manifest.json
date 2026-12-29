@@ -25,17 +25,6 @@
     },
     {
       "group": "EBiDAN/BUDDiiS",
-      "folder": "EBiDAN/BUDDiiS/HARUKI",
-      "textFile": "./EBiDAN/BUDDiiS/HARUKI/text.txt",
-      "images": [
-        "./EBiDAN/BUDDiiS/HARUKI/HARIKI003.webp",
-        "./EBiDAN/BUDDiiS/HARUKI/HARUKI001.webp",
-        "./EBiDAN/BUDDiiS/HARUKI/HARUKI002.webp",
-        "./EBiDAN/BUDDiiS/HARUKI/HARUKI004.webp"
-      ]
-    },
-    {
-      "group": "EBiDAN/BUDDiiS",
       "folder": "EBiDAN/BUDDiiS/KEVIN",
       "textFile": "./EBiDAN/BUDDiiS/KEVIN/text.txt",
       "images": [
