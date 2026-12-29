@@ -104,6 +104,16 @@
     },
     {
       "group": "EBiDAN/ICEx",
+      "folder": "EBiDAN/ICEx/山本龍人",
+      "textFile": "./EBiDAN/ICEx/%E5%B1%B1%E6%9C%AC%E9%BE%8D%E4%BA%BA/text.txt",
+      "images": [
+        "./EBiDAN/ICEx/%E5%B1%B1%E6%9C%AC%E9%BE%8D%E4%BA%BA/yamamoto_--1.jpg",
+        "./EBiDAN/ICEx/%E5%B1%B1%E6%9C%AC%E9%BE%8D%E4%BA%BA/yamamoto_--2.webp",
+        "./EBiDAN/ICEx/%E5%B1%B1%E6%9C%AC%E9%BE%8D%E4%BA%BA/yamamoto_--3.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/ICEx",
       "folder": "EBiDAN/ICEx/志賀李玖",
       "textFile": "./EBiDAN/ICEx/%E5%BF%97%E8%B3%80%E6%9D%8E%E7%8E%96/text.txt",
       "images": [
