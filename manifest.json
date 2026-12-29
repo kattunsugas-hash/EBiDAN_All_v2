@@ -82,6 +82,16 @@
     },
     {
       "group": "EBiDAN/ICEx",
+      "folder": "EBiDAN/ICEx/中村旺太郎",
+      "textFile": "./EBiDAN/ICEx/%E4%B8%AD%E6%9D%91%E6%97%BA%E5%A4%AA%E9%83%8E/text.txt",
+      "images": [
+        "./EBiDAN/ICEx/%E4%B8%AD%E6%9D%91%E6%97%BA%E5%A4%AA%E9%83%8E/outarou_001.png",
+        "./EBiDAN/ICEx/%E4%B8%AD%E6%9D%91%E6%97%BA%E5%A4%AA%E9%83%8E/outarou_002.webp",
+        "./EBiDAN/ICEx/%E4%B8%AD%E6%9D%91%E6%97%BA%E5%A4%AA%E9%83%8E/outarou_003.webp"
+      ]
+    },
+    {
+      "group": "EBiDAN/ICEx",
       "folder": "EBiDAN/ICEx/志賀李玖",
       "textFile": "./EBiDAN/ICEx/%E5%BF%97%E8%B3%80%E6%9D%8E%E7%8E%96/text.txt",
       "images": [
