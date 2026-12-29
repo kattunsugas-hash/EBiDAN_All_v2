@@ -114,6 +114,16 @@
     },
     {
       "group": "EBiDAN/ICEx",
+      "folder": "EBiDAN/ICEx/筒井俊旭",
+      "textFile": "./EBiDAN/ICEx/%E7%AD%92%E4%BA%95%E4%BF%8A%E6%97%AD/text.txt",
+      "images": [
+        "./EBiDAN/ICEx/%E7%AD%92%E4%BA%95%E4%BF%8A%E6%97%AD/ttui_002.webp",
+        "./EBiDAN/ICEx/%E7%AD%92%E4%BA%95%E4%BF%8A%E6%97%AD/ttui_003.webp",
+        "./EBiDAN/ICEx/%E7%AD%92%E4%BA%95%E4%BF%8A%E6%97%AD/tutui_001.jpg"
+      ]
+    },
+    {
+      "group": "EBiDAN/ICEx",
       "folder": "EBiDAN/ICEx/阿久根温世",
       "textFile": "./EBiDAN/ICEx/%E9%98%BF%E4%B9%85%E6%A0%B9%E6%B8%A9%E4%B8%96/text.txt",
       "images": [
